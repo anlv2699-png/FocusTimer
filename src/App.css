@@ -1,4 +1,3 @@
-/* Reset toàn trang */
 * {
   margin: 0;
   padding: 0;
@@ -15,13 +14,12 @@ body {
   background: linear-gradient(135deg, #74ebd5, #acb6e5);
 }
 
-/* Container chính */
 .app-container {
   height: 100%;
   width: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: center;  /* giữa dọc */
-  align-items: center;      /* giữa ngang */
+  justify-content: center;  
+  align-items: center;      
   text-align: center;
 }
