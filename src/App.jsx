@@ -1,12 +1,9 @@
-import CartItem from "./CartItem";
+import FocusTimer from "./FocusTimer.jsx";
 
 function App() {
   return (
     <div style={styles.app}>
-      <h1>Giỏ hàng của bạn</h1>
-
-      <CartItem />
-
+      <FocusTimer></FocusTimer>
     </div>
   );
 }
